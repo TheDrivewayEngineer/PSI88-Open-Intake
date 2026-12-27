@@ -4,6 +4,8 @@
 
 I'm developing a printable, modular intake manifold for the PSI 8.8L V8. This repository is the permanent home for the design files, fit checks, and development notes. Downloads are free; no payment or account is required.
 
+**[🍺 Buy me a beer on Ko-fi](https://ko-fi.com/thedrivewayengineer)** — optional support helps fund materials, prototypes, and testing.
+
 ## Download the current prototype
 
 **R07 — PLA cold-fit prototype (December 2026)**
@@ -41,11 +43,12 @@ This first public release contains STL and DXF geometry; editable CAD/source fil
 
 ## Follow the build or support the project
 
+- [🍺 Buy me a beer on Ko-fi](https://ko-fi.com/thedrivewayengineer)
 - [The Driveway Engineer on YouTube](https://www.youtube.com/channel/UCOOxs8eWBHbih7Hxv-NmOQA)
 - [The Driveway Engineer merch store](https://the-driveway-engineer-shop.fourthwall.com/)
 - [Share test-fit feedback or report a problem](https://github.com/TheDrivewayEngineer/PSI88-Open-Intake/issues)
 
-If you find the files useful, watching the videos, sharing your experience, or buying merchandise helps keep development going. Financial support is optional and never a prerequisite for downloading the files.
+If you find the files useful, watching the videos, sharing your experience, buying merchandise, or leaving a voluntary tip helps keep development going. Financial support is optional and never a prerequisite for downloading the files.
 
 ## License
 
