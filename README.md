@@ -25,6 +25,14 @@ F01 — separate scan-derived 2D cut profiles for 12.7 mm (1/2 inch) material. T
 
 [Development and fitment notes](docs/FITMENT.md) · [File checksums](downloads/SHA256SUMS.txt) · [License](LICENSE)
 
+## Assembly preview and airflow study
+
+- [Download the R07 assembly model (.glb)](https://raw.githubusercontent.com/TheDrivewayEngineer/PSI88-Open-Intake/main/downloads/R07_Assembly.glb) — six intake prototype components in assembly position. A visual model, not parametric CAD.
+- [Download OpenFOAM inputs and selected results (.zip)](https://raw.githubusercontent.com/TheDrivewayEngineer/PSI88-Open-Intake/main/downloads/PSI88_R07_OpenFOAM_Inputs_and_Results.zip) — geometry, mesh/solver setup scripts, results CSVs, and static plots. The larger archive of solved case fields and logs is not included in this public package.
+- [Read the CFD summary and limitations](docs/CFD.md).
+
+![R07 OpenFOAM comparative screening results](docs/R07_tests.png)
+
 ## Project status and safety
 
 This is an experimental design. R07 is intended only for ambient-temperature, unpressurized physical mock-up. **Do not run an engine with these prototype parts or apply manifold pressure.** Material, seals, fasteners, heat, vibration, fuel compatibility, pressure resistance, and operational durability require validation before any functional use. CFD or dimensional fit checks alone do not establish operating safety.
