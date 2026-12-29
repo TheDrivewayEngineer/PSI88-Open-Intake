@@ -8,6 +8,28 @@ I'm developing a printable, modular intake manifold for the PSI 8.8L V8. This re
 
 ## Download the current prototype
 
+**R08 Interlock — PA12-CF20 fit prototype (December 2026)**
+
+**Download all three print ZIPs** for the complete seven-piece intake. Each includes the same fit coupons and inspection notes. You only need one set of coupons.
+
+- [Runner modules A1 and A2](https://raw.githubusercontent.com/TheDrivewayEngineer/PSI88-Open-Intake/main/downloads/R08_A.zip)
+- [Runner modules B1 and B2](https://raw.githubusercontent.com/TheDrivewayEngineer/PSI88-Open-Intake/main/downloads/R08_B.zip)
+- [Front and rear plenum halves and center spline](https://raw.githubusercontent.com/TheDrivewayEngineer/PSI88-Open-Intake/main/downloads/R08_Plenum.zip)
+
+[Assembly model (zipped GLB)](https://raw.githubusercontent.com/TheDrivewayEngineer/PSI88-Open-Intake/main/downloads/R08_Assembly.zip) · [Assembly view](docs/R08/Assembly.png) · [Runner tongue](docs/R08/Tongue.png) · [Center spline](docs/R08/Center.png)
+
+R08 uses a continuous oval tongue around each runner opening and a separate U-shaped spline between the plenum halves. The joints retain the bolts and allow room for adhesive. The removable lid keeps its own seal.
+
+![R08 runner tongue and exploded center spline](docs/R08_Interlock_View.png)
+
+1. Start with the small samples in `Fit_test`. Print one tongue, two grooves and one spline to check the nominal 0.30 mm clearance per side.
+2. Print one of each of the seven STLs in `Print` at 100% scale in millimeters. Use the matching R08 parts together.
+3. Dry-fit the entire assembly before bonding. Check the ports, mating faces and tool access. See `README.txt` and `Checks.txt` inside the ZIP for details. The separate GLB shows the parts assembled.
+
+**R08 has been checked digitally only.** Physical fit, adhesive strength, heat resistance and sealing still need testing.
+
+## Previous prototype
+
 **R07 — PLA cold-fit prototype (December 2026)**
 
 [**Download the complete R07 printable package (.zip)**](https://raw.githubusercontent.com/TheDrivewayEngineer/PSI88-Open-Intake/main/downloads/PSI88_R07_H2D_ColdFit.zip)
@@ -25,9 +47,9 @@ F01 — separate scan-derived 2D cut profiles for 12.7 mm (1/2 inch) material. T
 | Bank A flange | [DXF](https://raw.githubusercontent.com/TheDrivewayEngineer/PSI88-Open-Intake/main/flanges/PSI88_F01_A_12p7mm.dxf) |
 | Bank B flange | [DXF](https://raw.githubusercontent.com/TheDrivewayEngineer/PSI88-Open-Intake/main/flanges/PSI88_F01_B_12p7mm.dxf) |
 
-[Development and fitment notes](docs/FITMENT.md) · [File checksums](downloads/SHA256SUMS.txt) · [License](LICENSE)
+[R07 development and fitment notes](docs/FITMENT.md) · [File checksums](downloads/SHA256SUMS.txt) · [License](LICENSE)
 
-## Assembly preview and airflow study
+## R07 assembly preview and airflow study
 
 - [Download the R07 assembly model (.glb)](https://raw.githubusercontent.com/TheDrivewayEngineer/PSI88-Open-Intake/main/downloads/R07_Assembly.glb) — six intake prototype components in assembly position. A visual model, not parametric CAD.
 - [Download OpenFOAM inputs and selected results (.zip)](https://raw.githubusercontent.com/TheDrivewayEngineer/PSI88-Open-Intake/main/downloads/PSI88_R07_OpenFOAM_Inputs_and_Results.zip) — geometry, mesh/solver setup scripts, results CSVs, and static plots. The larger archive of solved case fields and logs is not included in this public package.
@@ -39,7 +61,7 @@ F01 — separate scan-derived 2D cut profiles for 12.7 mm (1/2 inch) material. T
 
 This is an experimental design. R07 is intended only for ambient-temperature, unpressurized physical mock-up. **Do not run an engine with these prototype parts or apply manifold pressure.** Material, seals, fasteners, heat, vibration, fuel compatibility, pressure resistance, and operational durability require validation before any functional use. CFD or dimensional fit checks alone do not establish operating safety.
 
-This first public release contains STL and DXF geometry; editable CAD/source files and further validation documentation will be added as they become available and can be redistributed. Do not assume future revisions are interchangeable.
+The repository contains STL and DXF geometry. Editable CAD/source files and further validation documentation will be added as they become available and can be redistributed. Do not assume future revisions are interchangeable.
 
 ## Follow the build or support the project
 
