@@ -6,6 +6,10 @@ I'm developing a printable, modular intake manifold for the PSI 8.8L V8. This re
 
 **[🍺 Buy me a beer on Ko-fi](https://ko-fi.com/thedrivewayengineer)** — optional support helps fund materials, prototypes, and testing.
 
+## 8.8L reference scans
+
+[Preview and download the four full-resolution scans](scans/8.8/) of the intake valley, the valley with fuel rails, the intake manifold and the Holley lid. You can restore each scan separately. Use these meshes for reference and verify dimensions on your hardware.
+
 ## Download the current prototype
 
 **R08 Interlock — PA12-CF20 fit prototype (December 2026)**
